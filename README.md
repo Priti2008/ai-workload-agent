@@ -1,4 +1,4 @@
-~## AI-Powered Team Workload Management Agent
+~# AI-Powered Team Workload Management Agent
 
 An intelligent capacity planning and workload rebalancing assistant built using **Python** and **Streamlit**. It helps team leads and project managers monitor member bandwidth, identify over-allocated teammates, and automatically redistribute tasks for balanced execution.
 
